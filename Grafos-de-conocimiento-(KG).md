@@ -34,9 +34,9 @@ Los gráficos de conocimiento son muy versátiles y pueden utilizarse de varias 
 
 1. **Recuperación de información**: Los grafos de conocimiento mejoran los motores de búsqueda al comprender las relaciones entre términos. Por ejemplo, cuando se busca «libros de George Orwell», un grafo de conocimiento ayuda al motor a recuperar libros relacionados con ese autor.
   
-2. **Sistemas de recomendación: Los grafos de conocimiento ofrecen recomendaciones contextualizadas. Por ejemplo, un sistema de recomendación de películas podría sugerir películas con actores que le gustan al usuario o películas similares a las que ha disfrutado en el pasado.
+2. **Sistemas de recomendación:** Los grafos de conocimiento ofrecen recomendaciones contextualizadas. Por ejemplo, un sistema de recomendación de películas podría sugerir películas con actores que le gustan al usuario o películas similares a las que ha disfrutado en el pasado.
 
-3. **3. Comprensión del lenguaje natural (NLU)**: Los grafos de conocimiento mejoran las aplicaciones NLP proporcionando información de fondo. Por ejemplo, un chatbot podría utilizar un grafo de conocimiento para entender preguntas sobre productos o lugares concretos.
+3. **Comprensión del lenguaje natural (NLU)**: Los grafos de conocimiento mejoran las aplicaciones NLP proporcionando información de fondo. Por ejemplo, un chatbot podría utilizar un grafo de conocimiento para entender preguntas sobre productos o lugares concretos.
 
 4. **Razonamiento e inferencia**: Los grafos de conocimiento permiten a los sistemas hacer inferencias encontrando caminos entre entidades. Por ejemplo, dado que «Alicia trabaja con Bob» y «Bob vive en París», un sistema podría inferir una conexión entre Alicia y París.
 
@@ -95,6 +95,6 @@ WHERE {
 }
 ```
 
-Esta consulta devuelve todas las entidades que actuaron en la «Película A».
+Esta consulta devuelve todas las entidades que actuaron en la «Alfajores asesinos».
 
 ---
